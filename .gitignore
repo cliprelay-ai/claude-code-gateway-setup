@@ -1,0 +1,4 @@
+.env*
+*.local.*
+.aider*
+__pycache__/

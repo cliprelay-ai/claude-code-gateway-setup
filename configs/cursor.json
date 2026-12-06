@@ -1,0 +1,5 @@
+{
+  "Override OpenAI Base URL": "https://cliprelayai.com/v1",
+  "OpenAI API Key": "<ClipRelay key>",
+  "Custom model": "gpt-6.2-astra"
+}

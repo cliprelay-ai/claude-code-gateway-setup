@@ -1,0 +1,6 @@
+{
+  "API Provider": "OpenAI Compatible",
+  "Base URL": "https://cliprelayai.com/v1",
+  "API Key": "<ClipRelay key>",
+  "Model ID": "claude-sonnet-5-5"
+}

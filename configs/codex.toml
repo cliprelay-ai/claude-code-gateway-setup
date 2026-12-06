@@ -1,0 +1,9 @@
+model = "gpt-6.2-astra"
+model_provider = "cliprelay"
+
+[model_providers.cliprelay]
+name = "ClipRelay"
+base_url = "https://cliprelayai.com/v1"
+env_key = "CLIPRELAY_API_KEY"
+wire_api = "responses"
+requires_openai_auth = false
