@@ -112,3 +112,9 @@ From this checkout, run `node --test tests/verify.test.mjs` and `python tests/la
 ## Direct links
 
 [Pricing](https://cliprelayai.com/pricing) · [Cost calculator](https://cliprelayai.com/calculator) · [Agent setup guides](https://cliprelayai.com/agent-tools) · [Service status](https://cliprelayai.com/status) · [API keys and usage](https://cliprelayai.com/relay)
+
+## Related ClipRelay Repositories
+
+[ClipRelay AI](https://cliprelayai.com) · [GitHub organization](https://github.com/cliprelay-ai)
+
+[Remote MCP](https://github.com/cliprelay-ai/cliprelay-ai-mcp) · [Brand knowledge base](https://github.com/cliprelay-ai/brand-knowledge-base) · [Seedance 2.5](https://github.com/cliprelay-ai/seedance-2-5-api-starter) · [Kling 4.0](https://github.com/cliprelay-ai/kling-4-0-api-starter) · [ComfyUI](https://github.com/cliprelay-ai/cliprelay-comfyui-nodes) · [n8n](https://github.com/cliprelay-ai/n8n-ai-video-workflows)
